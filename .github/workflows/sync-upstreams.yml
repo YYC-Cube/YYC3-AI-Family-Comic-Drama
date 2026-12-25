@@ -36,9 +36,7 @@ jobs:
           labels: |
             upstream-sync
             automated
+          # 四个 yyc3-* 目录已于 2026-09-26 拆分为独立 git 仓库并在根仓 .gitignore 中忽略，
+          # 根仓不再跟踪它们（git add 会报 pathspec did not match any files）；仅提交同步报告
           add-paths: |
-            yyc3-0379-world/**
-            yyc3-ai-agent-archive/**
-            yyc3-minimax-h3/**
-            yyc3-ai-manju-studio/**
             scripts/upstream-sync-report.md
